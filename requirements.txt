@@ -1,0 +1,6 @@
+python-telegram-bot==20.7
+ccxt==4.2.25
+pandas==2.1.4
+requests==2.31.0
+python-dotenv==1.0.0
+schedule==1.2.1
